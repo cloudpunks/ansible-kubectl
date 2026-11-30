@@ -1,5 +1,26 @@
 # Changelog
 
+## [2.11.3](https://github.com/rolehippie/kubectl/compare/v2.11.2...v2.11.3) (2026-11-30)
+
+* automated readme update [skip ci] ([f1efbf0](https://github.com/rolehippie/kubectl/commit/f1efbf0f67ba4d558cbdd09aefa4cba0f7d0993a))
+* automated release update [skip ci] ([ce2f600](https://github.com/rolehippie/kubectl/commit/ce2f600b20d957baca7d669908bcda4974255a4d))
+* automated release update [skip ci] ([da47c89](https://github.com/rolehippie/kubectl/commit/da47c896ca601e3a69aba777b9d645e2f4f11bd6))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.22.0 ([#88](https://github.com/rolehippie/kubectl/issues/88)) ([e4da361](https://github.com/rolehippie/kubectl/commit/e4da361c59e4450491bfcf7bd6602f0fdd7c1490))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#99](https://github.com/rolehippie/kubectl/issues/99)) ([d3d544d](https://github.com/rolehippie/kubectl/commit/d3d544d6994c57c8808fc1759301510cad28a027))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.4 ([#92](https://github.com/rolehippie/kubectl/issues/92)) ([e60de70](https://github.com/rolehippie/kubectl/commit/e60de70bd226b7fb49cb9b66a0334d3f23198142))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#94](https://github.com/rolehippie/kubectl/issues/94)) ([990da4f](https://github.com/rolehippie/kubectl/commit/990da4f8771af4080e1fc4961d7f9ee99b185587))
+* **mise:** update dependency pipx:ansible-lint to v26.11.0 ([#90](https://github.com/rolehippie/kubectl/issues/90)) ([15d011b](https://github.com/rolehippie/kubectl/commit/15d011bc3ec6d338230ce1b898d0af5e876c0d16))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#95](https://github.com/rolehippie/kubectl/issues/95)) ([a368502](https://github.com/rolehippie/kubectl/commit/a368502900ba1c42161ab516c73b8d8760a5f452))
+* **mise:** update dependency pipx:molecule to v26.11.0 ([#91](https://github.com/rolehippie/kubectl/issues/91)) ([3e60725](https://github.com/rolehippie/kubectl/commit/3e607255bfcf0cce0fc2b6a9715f274f82f9e5ea))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#96](https://github.com/rolehippie/kubectl/issues/96)) ([3509c1b](https://github.com/rolehippie/kubectl/commit/3509c1bdb356c6899a6d24d0a032d4f78dd22123))
+* **mise:** update dependency prek to v0.5.10 ([#89](https://github.com/rolehippie/kubectl/issues/89)) ([f3f19b2](https://github.com/rolehippie/kubectl/commit/f3f19b2d8c7df38fbe1b18deb5e3e7aab62ac5bb))
+* **mise:** update dependency prek to v0.5.11 ([#93](https://github.com/rolehippie/kubectl/issues/93)) ([6d696de](https://github.com/rolehippie/kubectl/commit/6d696de0e726ba5e8d5ed9d25c7e0dcaa5627f20))
+* **mise:** update dependency prek to v0.5.12 ([#98](https://github.com/rolehippie/kubectl/issues/98)) ([c2d7858](https://github.com/rolehippie/kubectl/commit/c2d7858272e0f5f622eeb809bf3da5fea2415ea4))
+* **patch:** update dependency kubernetes/kubernetes to v1.37.3 ([#97](https://github.com/rolehippie/kubectl/issues/97)) ([a9eb1ae](https://github.com/rolehippie/kubectl/commit/a9eb1ae695d51b591d9d04b5bebaffafb6ab830f))
+
 ## [2.11.2](https://github.com/rolehippie/kubectl/compare/v2.11.1...v2.11.2) (2026-11-02)
 
 ### Dependencies
