@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.12.0](https://github.com/rolehippie/kubectl/compare/v2.11.3...v2.12.0) (2026-12-07)
+
+### Features
+
+* extend arch detection list to all available values ([f0429ee](https://github.com/rolehippie/kubectl/commit/f0429ee9b2aeb3b743714f0f0b202f7341e39d73))
+
+### Dependencies
+
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#101](https://github.com/rolehippie/kubectl/issues/101)) ([ec5f03d](https://github.com/rolehippie/kubectl/commit/ec5f03dd3cc93b009b2365777448a55dbbc31084))
+* **mise:** update dependency prek to v0.6.0 ([#100](https://github.com/rolehippie/kubectl/issues/100)) ([6b99961](https://github.com/rolehippie/kubectl/commit/6b999614dd971b1aabdde28ee89020b7db3b3aee))
+* **mise:** update dependency prek to v0.6.1 ([#102](https://github.com/rolehippie/kubectl/issues/102)) ([addb40b](https://github.com/rolehippie/kubectl/commit/addb40b30829f941ac7c7424b05a40899afdd350))
+
 ## [2.11.3](https://github.com/rolehippie/kubectl/compare/v2.11.2...v2.11.3) (2026-11-30)
 
 * automated readme update [skip ci] ([f1efbf0](https://github.com/rolehippie/kubectl/commit/f1efbf0f67ba4d558cbdd09aefa4cba0f7d0993a))
