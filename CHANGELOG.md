@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.12.1](https://github.com/rolehippie/kubectl/compare/v2.12.0...v2.12.1) (2026-12-15)
+
+* automated readme update [skip ci] ([fd15d0e](https://github.com/rolehippie/kubectl/commit/fd15d0e9a566c18a1861f612d75a329e5440d151))
+
+### Dependencies
+
+* **patch:** update dependency kubernetes/kubernetes to v1.37.4 ([#103](https://github.com/rolehippie/kubectl/issues/103)) ([7e23094](https://github.com/rolehippie/kubectl/commit/7e23094121c183b7d198ee34717d8878841b1818))
+
 ## [2.12.0](https://github.com/rolehippie/kubectl/compare/v2.11.3...v2.12.0) (2026-12-07)
 
 ### Features
